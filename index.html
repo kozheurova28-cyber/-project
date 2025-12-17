@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Книжковий Рай</title>
+
+  <!-- Шрифти: Lora (заголовки) + Roboto (текст) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- 1) HERO -->
+  <main class="section-main">
+    <img class="section-main-logo" src="img/logo.png" alt="Логотип бібліотеки" />
+
+    <h1 class="section-main-title">Книжковий Рай</h1>
+    <h2 class="section-main-subtitle">Відкрий для себе наступну чудову книгу</h2>
+
+    <button class="section-main-button" type="button">Дізнатися більше</button>
+  </main>
+
+  <!-- 2) ABOUT -->
+  <section class="second-section">
+    <div class="second-section-content">
+      <img class="second-section-img" src="img/library.jpeg" alt="Зображення бібліотеки" />
+
+      <div class="second-section-info">
+        <h3 class="section-subtitle">ЛАСКАВО ПРОСИМО ДО КНИЖКОВОГО РАЮ</h3>
+        <h3 class="section-title">Про нашу бібліотеку</h3>
+
+        <p class="second-section-text">
+          Ласкаво просимо до нашої бібліотеки, де ви знайдете широкий вибір книг для будь-якого віку та вподобань.
+          Ми створили затишний простір для читання, навчання та відпочинку.
+        </p>
+
+        <p class="second-section-name">
+          <span class="second-section-name2">КІРІЛ МАГДИШ</span> — засновник «Книжкового Раю»
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3) COLLECTION -->
+  <section class="third-section">
+    <h3 class="section-title third-section-title">Наша колекція</h3>
+
+    <div class="third-section-books">
+      <div class="third-section-book">
+        <img src="img/book1.png" alt="Книга 1" class="book-img" />
+        <h4 class="book-title">Маленький принц</h4>
+        <p class="book-author">Антуан де Сент-Екзюпері</p>
+        <p class="book-price">150 грн</p>
+      </div>
+
+      <div class="third-section-book">
+        <img src="img/book2.png" alt="Книга 2" class="book-img" />
+        <h4 class="book-title">1984</h4>
+        <p class="book-author">Джордж Орвелл</p>
+        <p class="book-price">190 грн</p>
+      </div>
+
+      <div class="third-section-book">
+        <img src="img/book3.png" alt="Книга 3" class="book-img" />
+        <h4 class="book-title">Майстер і Маргарита</h4>
+        <p class="book-author">Михайло Булгаков</p>
+        <p class="book-price">220 грн</p>
+      </div>
+
+      <div class="third-section-book">
+        <img src="img/book4.png" alt="Книга 4" class="book-img" />
+        <h4 class="book-title">Гаррі Поттер</h4>
+        <p class="book-author">Дж. К. Ролінґ</p>
+        <p class="book-price">250 грн</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4) FOOTER + FORM -->
+  <footer class="footer">
+    <form class="footer-form" action="#">
+      <p class="form-title">Ім’я</p>
+      <input class="form-input" type="text" id="name" name="name" placeholder="Ваше ім’я" required />
+
+      <p class="form-title">Електронна пошта</p>
+      <input class="form-input" type="email" id="email" name="email" placeholder="name@email.com" required />
+
+      <p class="form-title">Телефон</p>
+      <input class="form-input" type="tel" id="phone" name="phone" placeholder="+380..." />
+
+      <button class="footer-button" type="submit">Підписатися</button>
+    </form>
+  </footer>
+</body>
+</html>
